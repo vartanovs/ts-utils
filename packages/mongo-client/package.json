@@ -13,7 +13,7 @@
     "/lib"
   ],
   "dependencies": {
-    "mongodb": "6.3.0"
+    "mongodb": "7.10.0"
   },
   "devDependencies": {
     "typescript": "5.9.3"
